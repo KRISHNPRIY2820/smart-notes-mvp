@@ -69,7 +69,7 @@ The app is wrapped using Electron so it can run like a desktop application.
 ### 1. Clone the repo
 
 ```
-git clone <your-repo-link>
+git clone https://github.com/KRISHNPRIY2820/smart-notes-mvp.git
 cd smart-notes
 ```
 
@@ -119,14 +119,20 @@ npm start
 ---
 ## 📸 Screenshots
 
-_Add screenshots of the application below (recommended for better understanding):_
+
 
 - Main Interface  
-- Adding Notes  
-- Asking Questions  
-- Summary Output  
+- Adding Notes
+<img width="2362" height="924" alt="Screenshot 2026-03-30 034044" src="https://github.com/user-attachments/assets/b3d84f48-dab9-4472-b8d7-d7c6a723ab06" />
 
-> You can upload images to GitHub and display them here using markdown.
+- Asking Questions
+  <img width="2367" height="800" alt="Screenshot 2026-03-30 034107" src="https://github.com/user-attachments/assets/5cb144db-c2fb-4bc3-ad71-e6ef6bab753e" />
+
+- Summary Output  
+<img width="2373" height="660" alt="image" src="https://github.com/user-attachments/assets/7cccf1f1-d15b-4176-8385-911276747830" />
+<img width="2360" height="911" alt="image" src="https://github.com/user-attachments/assets/7ecc03ab-50e1-474a-a132-89c2a2a24489" />
+
+
 ## 🌟 Why this project
 
 Most note-taking tools today depend heavily on the cloud. This project explores a different direction — keeping everything local while still providing AI assistance.
