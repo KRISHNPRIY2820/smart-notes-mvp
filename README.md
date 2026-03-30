@@ -117,8 +117,8 @@ npm start
 * No persistent vector database yet
 
 ---
-## 📸 Screenshots
 
+<<<<<<< HEAD
 
 
 - Main Interface  
@@ -133,11 +133,18 @@ npm start
 <img width="2360" height="911" alt="image" src="https://github.com/user-attachments/assets/7ecc03ab-50e1-474a-a132-89c2a2a24489" />
 
 
+=======
+>>>>>>> 637208f (MODIFIED THE WHY THIS PROJECT)
 ## 🌟 Why this project
 
 Most note-taking tools today depend heavily on the cloud. This project explores a different direction — keeping everything local while still providing AI assistance.
 >This MVP focuses on building a strong local-first foundation, with scalability planned in future iterations.
 
+This project is not just about adding AI features to notes, but about helping users interact with their own knowledge more meaningfully.
+
+Instead of treating notes as static text, the goal is to make them searchable, connected, and understandable through context.
+
+The focus is on building a system that understands relationships between notes, rather than just storing them.
 ---
 
 ## 🚧 Future Improvements
