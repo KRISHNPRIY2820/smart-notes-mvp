@@ -146,7 +146,11 @@ Instead of treating notes as static text, the goal is to make them searchable, c
 
 The focus is on building a system that understands relationships between notes, rather than just storing them.
 ---
+## 🌍 Example Use Cases
 
+- A student revising multiple subjects can quickly find connections between topics  
+- A researcher can link related ideas across different notes  
+- A user can ask questions like “What did I learn about neural networks?” and get contextual answers  
 ## 🚧 Future Improvements
 
 - Multi-page UI instead of a single screen for better feature separation
